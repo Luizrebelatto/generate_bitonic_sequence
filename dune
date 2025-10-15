@@ -1,4 +1,5 @@
 (executable
  (public_name generate_bitonic_sequence)
  (name main)
+ (libraries dream yojson)
  (libraries generate_bitonic_sequence))
