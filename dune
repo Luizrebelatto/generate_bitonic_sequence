@@ -1,0 +1,4 @@
+(executable
+ (public_name generate_bitonic_sequence)
+ (name main)
+ (libraries generate_bitonic_sequence))

@@ -1,0 +1,17 @@
+# Dune and build artifacts
+_build/
+*.install
+*.exe
+*.cmo
+*.cmi
+*.o
+*.cmx
+*.merlin
+*.swp
+
+# Opam local switch
+.opam/
+
+# Editor
+.vscode/
+.idea/
