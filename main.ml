@@ -1,7 +1,7 @@
 open Dream
 open Yojson
 
-let generate_bitonic_sequence = Bitonic.generate_bitonic_sequence
+let generate_bitonic_sequence = Generate_bitonic_sequence.generate_bitonic_sequence
 
 let () =
   Dream.run
